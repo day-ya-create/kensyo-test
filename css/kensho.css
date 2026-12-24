@@ -1,0 +1,163 @@
+// <uniquifier>: Use a unique and descriptive class name
+// <weight>: Use a value from 100 to 900
+
+.noto-sans-jp-<uniquifier> {
+  font-family: "Noto Sans JP", 'Noto Serif JP',sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.weight100   {font-weight:100}
+.weight300   {font-weight:300}
+.weight400   {font-weight:400}
+.weight500   {font-weight:500}
+.weight600   {font-weight:600}
+.weight700   { font-weight:700}
+.weight900   {font-weight:900}
+.nomove     { margin-right: auto; margin-left: auto; position: fixed; z-index: 1; width: 750px }
+.nomove1 { margin: 0 auto; position: fixed; z-index: 1000; top: 12px; left: 850px }
+.sample-box img { vertical-align: bottom }
+body,td,th {
+	font-family: "Noto Sans JP", sans-serif;
+}
+html {
+ overflow-y: scroll;
+}
+fontfamily { font-family: "Noto Sans JP", sans-serif;}
+.selector { font-feature-settings: "palt" }
+.fade { -moz-transition: 0.3s ease-in-out; -o-transition: 0.3s ease-in-out; -webkit-transition: 0.3s ease-in-out; transition: 0.3s ease-in-out }
+.fade:hover  { filter: alpha(opacity=60); opacity: 0.7 }
+.kadomaru         { color: white; border-style: solid; border-radius: 10px       }
+.kadomaru4 { color: white; border-radius: 8px        }
+.kadomaru1 { font-size: 16px; line-height: 20px; background-color: #fff; padding: 20px; border: solid 1px #9fa0a0; border-radius: 10px       }
+.kadomaru2 { font-size: 19px; line-height: 24px; background-color: #fff; padding: 20px; border: solid 1px #9fa0a0; border-radius: 10px        }
+.kadomaru3 { background-color: #fff; padding: 40px; border-radius: 10px         }
+.line   { border: solid thin #42210b }
+.line1 { font-size: 19px; padding-right: 10px; padding-left: 20px; border: solid 1px #00438b }
+.line2 { font-size: 22px; padding-right: 10px; padding-left: 20px; border: solid 1px #00438b }
+.border { border: solid 0.5px #000000; border-collapse: collapse  }
+.line_brown       { border: solid 1px #866239 }
+.line_brown2  { border: solid 1px #866239; border-radius: 10px }
+.line_brown1 { border: dashed 1px #866239 }
+.line_brown_saide    { border-top: #866239; border-right: medium none #866239; border-bottom: medium none #866239; border-left: 1px dashed #866239 }
+.line_brown_top { border-top: 1px dashed #866239; border-right: medium none #866239; border-bottom: medium none #866239; border-left: #866239 }
+.line_red { border: solid 1px #ab2025 }
+.line_red1 { border: solid 1px #e60026 }
+.line_red_b { color: #af1a21; font-size: 30px; font-weight: 900; line-height: 42px; border: solid 4px }
+.line_black { border: solid 1px #000 }
+.line_green              { padding: 10px; border: solid 1px #3b882d }
+.line4 { border-style: solid none solid solid; border-width: 1px medium 1px 1px; border-color: #605f5f }
+.f5    { font-family: "Noto Sans JP", sans-serif;font-size: 5px; font-weight: 700; line-height: 5px }
+.f12         { font-size: 12px; font-family: "Noto Sans JP", sans-serif; line-height: 38px }
+.f13         { font-family: "Noto Sans JP", sans-serif;font-size: 13px; line-height: 23px }
+.f13b   { font-family: "Noto Sans JP", sans-serif;font-size: 13px; font-weight: 700 }
+.f14      { font-family: "Noto Sans JP",sans-serif;font-size: 14px; line-height: 28px }
+.f15     { font-family: "Noto Sans JP" sans-serif;font-size: 15px; line-height: 32px }
+.f15b    {font-family: "Noto Sans JP" sans-serif; font-size: 15px; font-weight: 600; line-height: 30px }
+.f16        { font-size: 16px; font-family: "Noto Sans JP", sans-serif; line-height: 24px }
+.f16-2  { font-family: "Noto Sans JP", sans-serif;font-size: 16px; line-height: 18px }
+.f17      { font-family: "Noto Sans JP", sans-serif;font-size: 17px; line-height: 26px }
+.f17-32  { font-size: 17px; font-family: "Noto Sans JP", sans-serif; line-height: 32px; padding: 20px 20px 20px 25px }
+.f17b     { font-family: "Noto Sans JP", sans-serif;font-size: 17px; font-weight: bold; line-height: 28px }
+.f18b        { font-family:"Noto Sans JP", sans-serif;font-size: 18px; font-weight: 900; line-height: 31px }
+.f18 { font-size: 18px; font-family: "Noto Sans JP", sans-serif; line-height: 31px }
+.f18-36 { font-size: 18px; font-family: "Noto Sans JP", sans-serif; line-height: 31px }
+.f18-40 { font-size: 18px; font-family: "Noto Sans JP", sans-serif; line-height: 40px }
+.f19b       { font-family: "Noto Sans JP", sans-serif;font-size: 19px; font-weight: 900; line-height: 29px }
+.f20       { font-size: 20px; font-family: "Noto Sans JP", sans-serif; line-height: 26px }
+.f20-40 { font-size: 20px; font-family: "Noto Sans JP", sans-serif; line-height: 40px }
+.f21-41 { font-size: 21px; font-family: "Noto Sans JP", sans-serif; line-height: 40px }
+.f19 { font-size: 19px; font-family: "Noto Sans JP", sans-serif; line-height: 26px }
+.f19-36 { font-size: 19px; font-family:"Noto Sans JP", sans-serif; line-height: 36px }
+.f20-38 { font-size: 20px; font-family: "Noto Sans JP", sans-serif; line-height: 38px }
+.f22        { font-size: 22px; font-family: "Noto Sans JP", sans-serif line-height: 42px }
+.f23  { font-size: 22px; font-family: "Noto Sans JP", sans-serif line-height: 37px ; line-height: 42px }
+.f24      { font-size: 24px; font-family: "Noto Sans JP", sans-serif line-height: 40px ; line-height: normal }
+.f24b   {font-family: "Noto Sans JP", sans-serif font-size: 24px; font-weight: bold; line-height: 30px }
+.f24b1   { font-family: "Noto Sans JP", sans-serif;font-size: 24px; font-weight: bold; line-height: 24px }
+.f25b     { font-family: "Noto Sans JP", sans-serif;font-size: 25px; font-weight: 800; line-height: 43px }
+.f25  { font-size: 25px; font-family: "Noto Sans JP", sans-serif; line-height: 45px }
+.f26b1    { font-family: "Noto Sans JP", sans-serif;font-size: 100%; font-weight: 600 }
+.f26b2 { font-size: 26px; font-family: "Noto Sans JP", sans-serif; font-weight: 600 }
+.f26-40 { font-size: 26px; font-family: "Noto Sans JP", sans-serif; font-weight: normal; line-height: 40px }
+.f27      { font-size: 27px; font-family: "Noto Sans JP", sans-serif; line-height: 50px }
+.f28b     {font-family: "Noto Sans JP", sans-serif; font-size: 28px; line-height: 39px }
+.f28 { font-size: 28px; font-family: "Noto Sans JP", sans-serif; line-height: 39px }
+.f29b { font-size: 29px; font-family: "Noto Sans JP", sans-serif; font-weight: 800; line-height: 39px }
+.f30b     { font-family: "Noto Sans JP", sans-serif;font-size: 30px; font-weight: bold; line-height: 40px }
+.f30    { font-size: 30px; font-family: "Noto Sans JP", sans-serif; line-height: 48px }
+.f31   {font-family: "Noto Sans JP", sans-serif; font-size: 31px }
+.f31b2   {font-family: "Noto Sans JP", sans-serif; font-size: 31px; font-weight: 600; line-height: 40px }
+.f32     { font-size: 32px; font-family: "Noto Sans JP", sans-serif; line-height: 46px }
+.f34b     {font-family: "Noto Sans JP", sans-serif; font-size: 34px; font-weight: 600; line-height: 44px }
+.f34   { font-size: 34px; font-family: "Noto Sans JP", sans-serif; line-height: 60px }
+.f35  { font-size: 35px; font-family: "Noto Sans JP", sans-serif; line-height: 50px }
+.f36b { font-size: 36px; font-family: "Noto Sans JP", sans-serif;font-weight: 900; line-height: 51px }
+.f36 { font-size: 36px; font-family: "Noto Sans JP", sans-serif; font-weight: 400; line-height: 51px }
+.f39b { font-size: 39px; font-family: "Noto Sans JP", sans-serif; font-weight: bold; line-height: 59px }
+.f46b1 { font-size: 46px; font-family: "Noto Sans JP", sans-serif; font-weight: 900; line-height: 60px }
+.f41b      { font-size: 41px; font-family: "Noto Sans JP", sans-serif; font-weight: 800; line-height: 62px }
+.f45b { font-size: 45px; font-family: "Noto Sans JP", sans-serif; font-weight: 700; line-height: 60px }
+.f47   {font-family: "Noto Sans JP", sans-serif; font-size: 47px; font-weight: lighter }
+.f47b { font-size: 47px; font-family: "Noto Sans JP", sans-serif;font-weight: 700 !important; line-height: 61px }
+.f52b1 { font-size: 52px; font-family: "Noto Sans JP", sans-serif; font-weight: 900 !important; line-height: 61px }
+.f51b2 { font-size: 51px; font-family: "Noto Sans JP", sans-serif; font-weight: 900 !important; line-height: 61px }
+.f51b3 { font-size: 51px; font-family: "Noto Sans JP", sans-serif; font-weight: 900 !important; line-height: 51px }
+.f53b { font-size: 53px; font-family: "Noto Sans JP", sans-serif; font-weight: 900 !important; font-stretch: ultra-expanded }
+.f53b1 { font-size: 53px; font-family: "Noto Sans JP", sans-serif; font-weight: 900 !important }
+.f53b2  {  color: #000;
+  text-shadow:1px 1px 0 #FFF, -1px -1px 0 #FFF,
+              -1px 1px 0 #FFF, 1px -1px 0 #FFF,
+              0px 1px 0 #FFF,  0-1px 0 #FFF,
+              -1px 0 0 #FFF, 1px 0 0 #FFF;font-size: 53px; font-family: "Noto Sans JP", sans-serif; font-weight: 900 }
+.f37 { font-size: 37px; font-family: "Noto Sans JP", sans-serif; line-height: 37px }
+.f60-84 { font-size: 60px; font-family: "Noto Serif JP', ÇlÇr ñæí©", "ÇlÇr Çoñæí©", "ÉqÉâÉMÉmñæí© Pro W3", ç◊ñæí©ëÃ, ïΩê¨ñæí©, serif; font-weight: 900; line-height: 84px }
+.f48 { font-size: 47px; font-family: "Noto Sans JP", sans-serif;font-weight: lighter }
+.f57b { font-size: 57px; font-family: "Noto Sans JP", sans-serif; font-weight: 900 }
+.f65 { font-size: 50px; font-family: "Noto Sans JP", sans-serif }
+.f13m { font-size: 13px; font-family: "Noto Serif JP"; line-height: 13px }
+.f18m { font-size: 18px; font-family: "Noto Serif JP", ïΩê¨ñæí©, serif; line-height: 34px }
+.f71b1   { font-family: "Noto Sans JP", sans-serif;font-size: 71px; font-weight: 900 !important; line-height: 0 }
+.f75b { font-size: 75px; font-family: "Noto Sans JP", sans-serif; font-weight: 900 !important; line-height: 0 }
+.f75b1 { color: #000;
+  text-shadow:2px 2px 0 #FFF, -2px -1px 0 #FFF,
+              -1px 1px 0 #FFF, 1px -1px 0 #FFF,
+              0px 1px 0 #FFF,  0-1px 0 #FFF,
+              -1px 0 0 #FFF, 1px 0 0 #FFF; font-size: 75px; font-family: "Noto Sans JP", sans-serif; font-weight: 900 !important; line-height: 0 }
+.f26-43m  { font-size: 26px; font-family: "Noto Serif JP", serif; line-height: 43px }
+.f17bm { font-size: 17px; font-family: "Noto Serif JP", serif; font-weight: 900; line-height: 20px }
+.f21m { font-size: 21px; font-family: "Noto Serif JP", serif; line-height: 34px }
+.f23m { font-size: 21px; font-family: "Noto Serif JP", serif; line-height: 43px }
+.f25m { font-size: 25px; font-family: "Noto Serif JP", serif; line-height: 34px }
+.f26m { font-size: 26px; font-family: "Noto Serif JP"; line-height: 40px }
+.f27m { font-size: 27px; font-family: "Noto Serif JP" }
+.f28mb { font-size: 28px; font-family: "Noto Serif JP" }
+.f29m  { font-size: 29px; font-family: "Noto Serif JP", serif; line-height: 34px }
+.f30m    { font-size: 30px; font-family: "Noto Serif JP"; line-height: 36px }
+.f30m1 { font-size: 30px; font-family: "Noto Serif JP"; line-height: 44px }
+.f32m { font-size: 32px; font-family: "Noto Serif JP"; line-height: 48px }
+.f36m { font-size: 36px; font-family: "Noto Serif JP"; line-height: 44px }
+.f34m { font-size: 34px; font-family: "Noto Serif JP"; line-height: 44px }
+.f26m1 { font-size: 26px; font-family: "Noto Serif JP"; line-height: 36px }
+.f38m { font-size: 38px; font-family: "Noto Sans JP", sans-serif; font-weight: bold }
+.f37m { font-size: 37px; font-family: "Noto Serif JP"; font-weight: bold; line-height: 45px }
+.f39m  { font-size: 39px; font-family: "Noto Serif JP"; font-weight: 700 }
+.f39m1 { font-size: 38px; font-family: "Noto Serif JP" }
+.f40m { font-size: 40px; font-family: "Noto Serif JP"; line-height: 52px }
+.f40m71 { font-size: 40px; font-family: "Noto Serif JP"; line-height: 71px }
+.f41m1 { font-size: 41px; font-family: "Noto Serif JP"; font-weight: 700; line-height: 52px }
+.f44m { font-size: 44px; font-family: "Noto Serif JP"; line-height: 55px }
+.f46m1 { font-size: 46px; font-family: "Noto Serif JP"; font-weight: 900; line-height: 80px }
+.f46m  { font-size: 46px; font-family: "Noto Serif JP"; font-weight: 700; line-height: 70px }
+.f47m { font-size: 47px; font-family: "Noto Serif JP"; font-weight: 600; line-height: 55px }
+.f48-80mb { font-size: 48px; font-family: "Noto Serif JP"; font-weight: 900; line-height: 80px }
+.f48-70mb { font-size: 48px; font-family: "Noto Serif JP"; font-weight: 700; line-height: 67px }
+.f49m { font-size: 49px; font-family: "Noto Serif JP"; font-weight: 900; line-height: 52px }
+.f50m { font-size: 50px; font-family: "Noto Serif JP"; font-weight: 900; line-height: 47px }
+.f52m { font-size: 52px; font-family: "Noto Serif JP"; font-weight: 900; line-height: 70px }
+.f55m1 { font-size: 55px; font-family: "Noto Serif JP"; font-weight: 700; line-height: 60px }
+.f56m { font-size: 56px; font-family: "Noto Serif JP"; line-height: 60px }
+.f60m { font-size: 60px; font-family: "Noto Serif JP"; line-height: 76px }
+.f70m1 { font-size: 70px; font-family: "Noto Serif JP"; font-weight: 700; line-height: 76px }
+.f90mb  { font-size: 90px; font-family: "Noto Serif JP"; font-weight: 900 }
+.f82mb  { font-size: 82px; font-family: "Noto Serif JP"; font-weight: 900; line-height: 92px }
